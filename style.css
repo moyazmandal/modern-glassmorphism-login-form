@@ -1,0 +1,228 @@
+        /* ================ Base Styles ================ */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: url('login_img.avif') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        /* ================ Login Board ================ */
+        .login-board {
+            width: 100%;
+            max-width: 600px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        .login-board h2 {
+            margin-bottom: 20px;
+            margin-top: 10px;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+        
+        .login-board button {
+            padding: 12px 25px;
+            background: rgba(0, 123, 255, 0.2);
+            border: 1px solid white;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            transition: 0.3s;
+            margin-bottom: 20px;
+        }
+        
+        .login-board button:hover {
+            background: rgba(0, 123, 255, 0.4);
+        }
+        
+        /* ================ Modal Styles ================ */
+body {
+    overflow: auto; /* background scroll default */
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none; /* toggle this with JS */
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+        .modal-overlay {
+    background: rgba(0, 0, 0, 0.4); /* dark overlay */
+    padding: 30px;
+    border-radius: 12px;
+}
+        .modal-content {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 5% auto;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            animation: animatezoom 0.6s;
+            margin-top: 260px;
+    max-height: 90vh;
+    overflow-y: auto;
+        }
+        
+        /* ================ Form Elements ================ */
+        .imgcontainer {
+            text-align: center;
+            margin: 20px 0;
+            position: relative;
+        }
+        
+        .imgcontainer h1 {
+            color: white;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+        
+        .close {
+            position: absolute;
+            right: 0;
+            top: -15px;
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+        }
+        
+        .close:hover {
+            color: red;
+            cursor: pointer;
+        }
+        
+        input[type=text], 
+        input[type=password] {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            display: inline-block;
+            border: 1px solid rgb(194, 194, 194);
+            background-color: transparent;
+            border-radius: 5px;
+            font-size: 16px;
+            color: white;
+        }
+        
+        input[type="text"]::placeholder,
+        input[type="password"]::placeholder {
+            color: #fcfcfc;
+            opacity: 0.8;
+        }
+        
+        button[type="submit"] {
+            background: white;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            padding: 14px 20px;
+            margin: 20px 0 10px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 40px;
+            transition: opacity 0.3s;
+        }
+        
+        button[type="submit"]:hover {
+            opacity: 0.8;
+        }
+        
+        /* ================ Footer Section ================ */
+        .footer-blur {
+            padding: 15px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            flex-wrap: wrap;
+        }
+        
+        .footer-blur label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        
+        .footer-blur a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        /* ================ Additional Buttons ================ */
+        .backbtn {
+            width: auto;
+            padding: 10px;
+            color: white;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .backbtn:hover {
+            text-decoration: underline;
+        }
+        
+        .register {
+            font-weight: 600;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        .register:hover {
+            text-decoration: underline;
+        }
+        
+        /* ================ Animations ================ */
+        @keyframes animatezoom {
+            from {transform: scale(0)} 
+            to {transform: scale(1)}
+        }
+        
+        /* ================ Responsive Adjustments ================ */
+        @media (max-width: 600px) {
+            .login-board {
+                padding: 20px;
+            }
+            
+            .modal-content {
+                padding: 20px;
+            }
+            
+            .footer-blur {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+            
+            .backbtn, .register {
+                margin-left: 0;
+            }
+        }
